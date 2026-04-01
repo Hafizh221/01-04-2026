@@ -1,0 +1,45 @@
+body {
+    font-family: sans-serif;
+}
+
+@media only screen and (min-width: 480px){
+h1 {
+    font-size: xx-small;
+}
+}
+@media only screen and (min-width: 768px){
+    h1 {
+        font-size: medium;
+    }
+    
+}
+@media only screen and (min-width: 1200px){
+    h1 {
+       font-size: xx-large;
+    }
+}
+.layout {
+    display: flex;
+}
+
+.navbar-vertical {
+    width: 200px;
+    min-height: 100vh;
+    background-color: navy;
+}
+
+.navbar-vertical a {
+    display: block;
+    padding: 15px;
+    color: white;
+    text-decoration: none;
+}
+
+.navbar-vertical a:hover {
+    background-color: lightgreen;
+    color: black;
+}
+
+.content {
+    padding: 20px;
+}
